@@ -1,5 +1,7 @@
 # Astro Starter Kit: Basics
 
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/itsdangold/dan.gold?utm_source=badge)
+
 ```sh
 npm create astro@latest -- --template basics
 ```
@@ -48,6 +50,7 @@ All commands are run from the root of the project, from a terminal:
 | `npm run preview`         | Preview your build locally, before deploying     |
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
+| `npm run bench`           | Run the stylesheet build benchmarks (Vitest)     |
 
 ## 👀 Want to learn more?
 
