@@ -7,11 +7,18 @@
     "start": "astro dev --host",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "bench": "vitest bench --run"
   },
   "dependencies": {
     "astro": "^3.5.4",
     "cssnano": "^6.0.1",
     "sass": "^1.69.5"
+  },
+  "devDependencies": {
+    "@codspeed/vitest-plugin": "^6.1.1",
+    "postcss": "^8.5.34",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7"
   }
 }
